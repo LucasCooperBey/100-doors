@@ -344,6 +344,20 @@
       "title": "I run four scans from one workflow line: a GitHub Actions workflow that runs a dependency audit, CodeQL, a secret scan and a container scan from one uses line",
       "gift_link": "https://github.com/SanDiegoAIStudio/security-scan-workflow",
       "room": 6
+    },
+    {
+      "day": 52,
+      "date": "2026-11-27",
+      "title": "I name five parts before I hand work over: a template and a shell script that refuses a spec that left out a label",
+      "gift_link": "https://github.com/SanDiegoAIStudio/five-part-spec",
+      "room": 6
+    },
+    {
+      "day": 53,
+      "date": "2026-11-28",
+      "title": "I end a clip in a glow and start the next there: a recipe and a shell script that scores the seam with SSIM",
+      "gift_link": "https://github.com/SanDiegoAIStudio/portal-seams",
+      "room": 6
     }
   ]
 }

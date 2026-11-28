@@ -4,7 +4,21 @@
 <link>https://github.com/LucasCooperBey/100-doors</link>
 <description>100 doors into the things I've made with AI, from my first app to the system I run now.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 27 Nov 2026 08:15:00 -0800</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 08:15:00 -0800</lastBuildDate>
+<item>
+<title>Door 53: I end a clip in a glow and start the next there: a recipe and a shell script that scores the seam with SSIM</title>
+<link>https://github.com/SanDiegoAIStudio/portal-seams</link>
+<guid isPermaLink="false">100-doors-day-53</guid>
+<pubDate>Sat, 28 Nov 2026 08:15:00 -0800</pubDate>
+<description>portal-seams: a recipe and a shell script that scores the seam between two clips with SSIM. Something to try: Clone SanDiegoAIStudio/portal-seams and run sh seam-check.sh on two clips, for example sh seam-check.sh clip-1.mp4 clip-2.mp4.</description>
+</item>
+<item>
+<title>Door 52: I name five parts before I hand work over: a template and a shell script that refuses a spec that left out a label</title>
+<link>https://github.com/SanDiegoAIStudio/five-part-spec</link>
+<guid isPermaLink="false">100-doors-day-52</guid>
+<pubDate>Fri, 27 Nov 2026 17:15:00 -0800</pubDate>
+<description>five-part-spec: a template, receiving-agent rules and a shell script that refuses a spec that left out a label. Something to try: Clone SanDiegoAIStudio/five-part-spec, copy SPEC.template.md to a new file, fill in the five parts, and run sh check-spec.sh on that file.</description>
+</item>
 <item>
 <title>Door 51: I run four scans from one workflow line: a GitHub Actions workflow that runs a dependency audit, CodeQL, a secret scan and a container scan from one uses line</title>
 <link>https://github.com/SanDiegoAIStudio/security-scan-workflow</link>
