@@ -1,8 +1,8 @@
-# Door 48: I get a message only when a target flips: a Cloudflare Worker that checks the addresses you list, records heartbeats, and sends a Telegram message only when one flips between up and down
+# Door 48: An alarm that stays quiet until your site or machine stops answering
 
 - **Date:** November 25, 2026
 - **Built:** November 13, 2026
-- **Room:** 5
+- **Room:** Agents (5 of 7)
 - **Gift:** [fleet-canary](https://github.com/SanDiegoAIStudio/fleet-canary)
 
 ## What it is

@@ -1,8 +1,8 @@
-# Door 47: I skip a scheduled job while a limit holds: a wrapped job skips until the reset the tool reads in the notice, or for a window of hours when it reads none
+# Door 47: When your AI plan runs out, other overnight jobs wait for the refill
 
 - **Date:** November 25, 2026
 - **Built:** November 14, 2026
-- **Room:** 5
+- **Room:** Agents (5 of 7)
 - **Gift:** [max-pool-governor](https://github.com/SanDiegoAIStudio/max-pool-governor)
 
 ## What it is

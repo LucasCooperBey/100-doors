@@ -1,8 +1,8 @@
-# Door 53: I end a clip in a glow and start the next there: a recipe and a shell script that scores the seam with SSIM
+# Door 53: Make the join between two AI video clips smoother
 
 - **Date:** November 28, 2026
 - **Built:** November 17, 2026
-- **Room:** 6
+- **Room:** Tools (4 of 7)
 - **Gift:** [portal-seams](https://github.com/SanDiegoAIStudio/portal-seams)
 
 ## What it is

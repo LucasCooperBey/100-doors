@@ -1,8 +1,8 @@
-# Door 52: I name five parts before I hand work over: a template and a shell script that refuses a spec that left out a label
+# Door 52: Give AI helpers less to guess: hand over the job in five parts
 
 - **Date:** November 27, 2026
 - **Built:** November 17, 2026
-- **Room:** 6
+- **Room:** Intent (1 of 7)
 - **Gift:** [five-part-spec](https://github.com/SanDiegoAIStudio/five-part-spec)
 
 ## What it is

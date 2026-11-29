@@ -1,8 +1,8 @@
-# Door 50: I give one tool a repository of its own: a Claude Code skill that runs five yes-or-no checks, scrubs the copy, searches the files, and starts out private
+# Door 50: Publish a tool you built privately, minus the private names
 
 - **Date:** November 26, 2026
 - **Built:** November 17, 2026
-- **Room:** 5
+- **Room:** Tools (4 of 7)
 - **Gift:** [opensource](https://github.com/LucasCooperBey/claude-skills/tree/main/skills/opensource)
 
 ## What it is
