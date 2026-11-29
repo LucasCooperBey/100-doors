@@ -460,6 +460,15 @@
       "room": 4,
       "room_name": "Tools",
       "room_slug": "tools"
+    },
+    {
+      "day": 54,
+      "date": "2026-11-28",
+      "title": "I see which repositories hold uncommitted work: a shell script that lists repositories with uncommitted work",
+      "gift_link": "https://github.com/SanDiegoAIStudio/dirty-repos",
+      "room": 2,
+      "room_name": "Capture",
+      "room_slug": "capture"
     }
   ]
 }

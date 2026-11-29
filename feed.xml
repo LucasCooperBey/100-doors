@@ -4,7 +4,15 @@
 <link>https://github.com/LucasCooperBey/100-doors</link>
 <description>100 doors into the things I've made with AI, from my first app to the system I run now.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 28 Nov 2026 08:15:00 -0800</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 17:15:00 -0800</lastBuildDate>
+<item>
+<title>Door 54: I see which repositories hold uncommitted work: a shell script that lists repositories with uncommitted work</title>
+<link>https://github.com/SanDiegoAIStudio/dirty-repos</link>
+<guid isPermaLink="false">100-doors-day-54</guid>
+<category>Capture</category>
+<pubDate>Sat, 28 Nov 2026 17:15:00 -0800</pubDate>
+<description>dirty-repos: a shell script that lists repositories under the folders you name that hold uncommitted work, with a count and a total. Something to try: Clone SanDiegoAIStudio/dirty-repos and run the script on the folders that hold your projects.</description>
+</item>
 <item>
 <title>Door 53: Make the join between two AI video clips smoother</title>
 <link>https://github.com/SanDiegoAIStudio/portal-seams</link>
