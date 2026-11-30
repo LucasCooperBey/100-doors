@@ -4,7 +4,23 @@
 <link>https://github.com/LucasCooperBey/100-doors</link>
 <description>100 doors into the things I've made with AI, from my first app to the system I run now.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 28 Nov 2026 17:15:00 -0800</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 17:15:00 -0800</lastBuildDate>
+<item>
+<title>Door 56: I cite a score with its caveat beside it: a dated ledger of AI benchmark verdicts and cited reasons</title>
+<link>https://github.com/SanDiegoAIStudio/benchmark-canon</link>
+<guid isPermaLink="false">100-doors-day-56</guid>
+<category>Agents</category>
+<pubDate>Sun, 29 Nov 2026 17:15:00 -0800</pubDate>
+<description>benchmark-canon: a ledger of AI benchmark verdicts dated 2026-07-17, each with a caveat or a do not cite line, and a tool that prints a citation and checks a draft. Something to try: Clone SanDiegoAIStudio/benchmark-canon and run python3 canon.py cite livebench.</description>
+</item>
+<item>
+<title>Door 55: I read one digest instead of three sites: a weekly finder for AI and tech meetups in the cities you list</title>
+<link>https://github.com/SanDiegoAIStudio/meetups-radar</link>
+<guid isPermaLink="false">100-doors-day-55</guid>
+<category>Agents</category>
+<pubDate>Sun, 29 Nov 2026 08:15:00 -0800</pubDate>
+<description>meetups-radar: a shell script that starts Apify event scrapers for the cities you list and a sorting step that writes a digest per city, a cross-city page and one JSON feed. Something to try: Clone SanDiegoAIStudio/meetups-radar and run python3 normalize_events.py fixtures 2026-11-02 to sort the sample items without an account.</description>
+</item>
 <item>
 <title>Door 54: I see which repositories hold uncommitted work: a shell script that lists repositories with uncommitted work</title>
 <link>https://github.com/SanDiegoAIStudio/dirty-repos</link>

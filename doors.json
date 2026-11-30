@@ -469,6 +469,24 @@
       "room": 2,
       "room_name": "Capture",
       "room_slug": "capture"
+    },
+    {
+      "day": 55,
+      "date": "2026-11-29",
+      "title": "I read one digest instead of three sites: a weekly finder for AI and tech meetups in the cities you list",
+      "gift_link": "https://github.com/SanDiegoAIStudio/meetups-radar",
+      "room": 5,
+      "room_name": "Agents",
+      "room_slug": "agents"
+    },
+    {
+      "day": 56,
+      "date": "2026-11-29",
+      "title": "I cite a score with its caveat beside it: a dated ledger of AI benchmark verdicts and cited reasons",
+      "gift_link": "https://github.com/SanDiegoAIStudio/benchmark-canon",
+      "room": 5,
+      "room_name": "Agents",
+      "room_slug": "agents"
     }
   ]
 }
