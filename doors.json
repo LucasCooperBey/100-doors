@@ -487,6 +487,15 @@
       "room": 5,
       "room_name": "Agents",
       "room_slug": "agents"
+    },
+    {
+      "day": 38,
+      "date": "2026-11-30",
+      "title": "Messy ideas need clear diagrams: turn an idea into an editable Excalidraw diagram that shows how the pieces connect",
+      "gift_link": "https://github.com/coleam00/excalidraw-diagram-skill",
+      "room": 4,
+      "room_name": "Tools",
+      "room_slug": "tools"
     }
   ]
 }

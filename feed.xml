@@ -4,7 +4,15 @@
 <link>https://github.com/LucasCooperBey/100-doors</link>
 <description>100 doors into the things I've made with AI, from my first app to the system I run now.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 17:15:00 -0800</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 12:15:00 -0800</lastBuildDate>
+<item>
+<title>Door 38: Messy ideas need clear diagrams: turn an idea into an editable Excalidraw diagram that shows how the pieces connect</title>
+<link>https://github.com/coleam00/excalidraw-diagram-skill</link>
+<guid isPermaLink="false">100-doors-day-38</guid>
+<category>Tools</category>
+<pubDate>Mon, 30 Nov 2026 12:15:00 -0800</pubDate>
+<description>excalidraw-diagram: Cole Medin's skill that turns an idea into an editable Excalidraw diagram, renders it, and lets the agent look at its own layout and fix it. Something to try: Clone coleam00/excalidraw-diagram-skill, copy it into .claude/skills/excalidraw-diagram, then ask your agent for a diagram. Setup is in Cole Medin's README.</description>
+</item>
 <item>
 <title>Door 56: I cite a score with its caveat beside it: a dated ledger of AI benchmark verdicts and cited reasons</title>
 <link>https://github.com/SanDiegoAIStudio/benchmark-canon</link>
