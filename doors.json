@@ -496,6 +496,24 @@
       "room": 5,
       "room_name": "Agents",
       "room_slug": "agents"
+    },
+    {
+      "day": 57,
+      "date": "2026-12-06",
+      "title": "I build the idea instead of filing a to-do: a kit that decides which ideas may be built without asking",
+      "gift_link": "https://github.com/SanDiegoAIStudio/build-spike",
+      "room": 7,
+      "room_name": "Recursion",
+      "room_slug": "recursion"
+    },
+    {
+      "day": 58,
+      "date": "2026-12-06",
+      "title": "I open the chat that wrote a page: a footer that links an HTML page to the Claude Code session",
+      "gift_link": "https://github.com/SanDiegoAIStudio/source-chat-footer",
+      "room": 3,
+      "room_name": "Memory",
+      "room_slug": "memory"
     }
   ]
 }

@@ -4,7 +4,23 @@
 <link>https://github.com/LucasCooperBey/100-doors</link>
 <description>100 doors into the things I've made with AI, from my first app to the system I run now.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 30 Nov 2026 12:15:00 -0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 17:25:00 -0800</lastBuildDate>
+<item>
+<title>Door 58: I open the chat that wrote a page: a footer that links an HTML page to the Claude Code session</title>
+<link>https://github.com/SanDiegoAIStudio/source-chat-footer</link>
+<guid isPermaLink="false">100-doors-day-58</guid>
+<category>Memory</category>
+<pubDate>Sun, 06 Dec 2026 17:25:00 -0800</pubDate>
+<description>source-chat-footer: a Python script and a footer template. Its Claude Code hook reminds the session to add a footer that links its transcript, and remove takes the footer off before you share the page. Something to try: Clone SanDiegoAIStudio/source-chat-footer and run bash examples/demo.sh to watch the footer go onto a sample page and come off again.</description>
+</item>
+<item>
+<title>Door 57: I build the idea instead of filing a to-do: a kit that decides which ideas may be built without asking</title>
+<link>https://github.com/SanDiegoAIStudio/build-spike</link>
+<guid isPermaLink="false">100-doors-day-57</guid>
+<category>Recursion</category>
+<pubDate>Sun, 06 Dec 2026 08:15:00 -0800</pubDate>
+<description>build-spike: a plain Python kit that counts how much of an automation's output is to-dos, says BUILD or ASK for one plan, and holds each build to a receipt and a passing check. Something to try: Clone SanDiegoAIStudio/build-spike and run bash examples/demo.sh, which walks through the kit offline in a temporary folder.</description>
+</item>
 <item>
 <title>Door 38: Messy ideas need clear diagrams: turn an idea into an editable Excalidraw diagram that shows how the pieces connect</title>
 <link>https://github.com/coleam00/excalidraw-diagram-skill</link>
