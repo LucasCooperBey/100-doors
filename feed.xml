@@ -4,7 +4,23 @@
 <link>https://github.com/LucasCooperBey/100-doors</link>
 <description>100 doors into the things I've made with AI, from my first app to the system I run now.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 17:25:00 -0800</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 17:15:00 -0800</lastBuildDate>
+<item>
+<title>Door 64: Test your AI against your own answer key</title>
+<link>https://github.com/SanDiegoAIStudio/golden-set</link>
+<guid isPermaLink="false">100-doors-day-64</guid>
+<category>Checks</category>
+<pubDate>Sat, 26 Dec 2026 17:15:00 -0800</pubDate>
+<description>golden-set: check an AI's labels against answers you wrote down first. Something to try: Clone SanDiegoAIStudio/golden-set and run sh examples/demo.sh.</description>
+</item>
+<item>
+<title>Door 61: Search a whole folder of YouTube transcripts for one line</title>
+<link>https://github.com/SanDiegoAIStudio/corpus-grep</link>
+<guid isPermaLink="false">100-doors-day-61</guid>
+<category>Memory</category>
+<pubDate>Sat, 26 Dec 2026 08:15:00 -0800</pubDate>
+<description>corpus-grep: search a folder of saved YouTube captions for a phrase you remember. Something to try: Clone SanDiegoAIStudio/corpus-grep and run python3 corpus_grep.py on the sample captions.</description>
+</item>
 <item>
 <title>Door 58: I open the chat that wrote a page: a footer that links an HTML page to the Claude Code session</title>
 <link>https://github.com/SanDiegoAIStudio/source-chat-footer</link>

@@ -514,6 +514,24 @@
       "room": 3,
       "room_name": "Memory",
       "room_slug": "memory"
+    },
+    {
+      "day": 61,
+      "date": "2026-12-26",
+      "title": "Search a whole folder of YouTube transcripts for one line",
+      "gift_link": "https://github.com/SanDiegoAIStudio/corpus-grep",
+      "room": 3,
+      "room_name": "Memory",
+      "room_slug": "memory"
+    },
+    {
+      "day": 64,
+      "date": "2026-12-26",
+      "title": "Test your AI against your own answer key",
+      "gift_link": "https://github.com/SanDiegoAIStudio/golden-set",
+      "room": 6,
+      "room_name": "Checks",
+      "room_slug": "checks"
     }
   ]
 }
